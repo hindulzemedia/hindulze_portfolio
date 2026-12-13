@@ -306,6 +306,7 @@ a.card{text-decoration:none}
 @media (hover: hover){.feed-ctrl button:hover{background:var(--ink);color:#fff}}
 .notes{display:flex;flex-direction:column;gap:12px}
 .note-card{border:1px solid var(--line);border-radius:18px;padding:18px 20px;background:var(--card);opacity:.45;transform:translateX(-8px);transition:all .5s var(--ease);box-shadow:var(--shadow)}
+button.note-card{appearance:none;width:100%;text-align:left;color:inherit;font:inherit;cursor:pointer}
 .notes.right .note-card{transform:translateX(8px)}
 .note-card.on{opacity:1;transform:none;border-color:rgba(var(--saffron-rgb),.45)}
 .note-card .t{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--accent-ink)}
@@ -912,4 +913,52 @@ footer{background:var(--dark);color:var(--on-dark);padding:76px 0 34px;overflow:
   .btn-primary:hover{background:#A93205}
   .btn-primary:hover{box-shadow:0 1px 2px oklch(0 0 0 / .08),0 10px 20px -14px oklch(0 0 0 / .3)}
   .card:hover,.member:hover,.feature:hover,.values > div:hover,.next3 > div:hover,.tab-b:hover,.pn a:hover,.share a:hover,.share button:hover{box-shadow:0 1px 2px oklch(0 0 0 / .04),0 14px 30px -18px oklch(0 0 0 / .2),inset 0 0 0 1px var(--line)}
+}
+
+/* ---------- Hindulze studio direction ---------- */
+:root{
+  --bg:#F7F7F4;
+  --bg-2:#EEEFEA;
+  --card:#FFFFFF;
+  --accent-ink:#A93608;
+  --line:oklch(0 0 0 / .09);
+  --line-2:oklch(0 0 0 / .16);
+}
+.hero h1 em,.phero h1 em{background:none;color:inherit;-webkit-text-fill-color:inherit}
+.g-text,.cta-inner h2 em,.hero h1 em .w > span,.phero h1 em .w > span,.cta-inner h2 em .w > span{background:none;color:inherit;-webkit-text-fill-color:inherit}
+canvas.ribbons{opacity:.42}
+.js .rv,.js .rv.in{opacity:1;transform:none;transition:none}
+.kicker{font-family:var(--body);font-size:12px;letter-spacing:.025em;font-weight:600}
+.kicker::before{display:none}
+.feature .fi{background:var(--bg-2);color:var(--ink-2)}
+.next3 > div::before{background:none;color:var(--accent-ink);-webkit-text-fill-color:currentColor}
+.tool i{background:var(--saffron);color:var(--ink)}
+.tab-p li::before{background:var(--saffron)}
+@media (hover:hover){
+  .card:hover,.feature:hover,.values > div:hover,.member:hover,.tab-b:hover,.w-card:hover,.play:hover,.featured:hover,.post:hover{transform:translateY(-2px)}
+}
+
+@media (max-width:760px){
+  canvas.ribbons,canvas.field{display:none}
+  .grain{display:none}
+  .feed{width:100%;grid-template-columns:minmax(0,1fr);justify-items:center;gap:20px}
+  .phone{width:min(340px,calc(100vw - 40px));margin-inline:auto}
+  .feed-ctrl{width:100%;margin:16px auto 0;align-items:center}
+  .feed-ctrl button{width:52px;height:52px;flex:0 0 52px;touch-action:manipulation}
+  .notes{width:100%;max-width:520px;min-width:0}
+  button.note-card{min-height:44px;padding:16px;text-align:left;touch-action:manipulation}
+  .note-card{opacity:.72;transform:none;transition:opacity .2s,border-color .2s,background-color .2s}
+  .note-card.on{opacity:1}
+  .editor{width:100%;max-width:100%;margin-inline:auto;border-radius:18px}
+  .ed-bar{justify-content:center;flex-wrap:wrap;text-align:center;padding:12px;gap:6px 10px;font-size:10px}
+  .ed-bar .lights{display:none}
+  .monitor{width:100%;height:clamp(220px,62vw,280px);min-height:0;aspect-ratio:auto}
+  .s-hook .big{font-size:clamp(28px,8vw,36px)}
+  .transport{justify-content:center;gap:10px;padding:12px}
+  .timeline{padding:6px 10px 14px;overflow:hidden}
+  .ruler{font-size:9px;margin-left:30px}
+  .track{gap:6px}
+  .track > span{width:22px;font-size:9px}
+  .clip{font-size:9px;padding-inline:4px}
+  .lane.a1{gap:1px;padding-inline:2px}
 }
